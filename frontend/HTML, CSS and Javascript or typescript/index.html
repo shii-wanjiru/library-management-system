@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kisii University Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Kisii University Library</h1>
+    <p>Browse, search and manage books</p>
+  </header>
+  <main>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by title or author...">
+      <button id="searchBtn">Search</button>
+      <button id="resetBtn">Show All</button>
+    </div>
+    <div class="config">
+      <label>API Base URL:</label>
+      <input type="text" id="apiUrl" value="http://localhost:4010">
+      <button id="loadBtn">Load Books</button>
+    </div>
+    <p id="status"></p>
+    <div id="booksGrid" class="grid"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
